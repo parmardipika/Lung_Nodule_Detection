@@ -123,7 +123,7 @@ This project demonstrates how deep learning can assist in medical imaging tasks.
 
 ---
 
-## 🧑‍🏫 Viva Insight (Important Line)
+
 
 > "The focus of this project was not just accuracy, but reducing false negatives to make the model safer for real-world medical diagnosis."
 
